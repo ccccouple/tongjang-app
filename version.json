@@ -1,8 +1,8 @@
 {
- "code": 330,
- "name": "1.23",
- "file": "woorijip-1.23.apk",
+ "code": 340,
+ "name": "1.24",
+ "file": "woorijip-1.24.apk",
  "size": 5542182,
- "sha256": "064d4c328d208f2da9443c3890947a8bd13170182c42521c484b2e18452f8fb5",
- "note": "앱을 열 때 새 버전을 저절로 받아 설치해요."
+ "sha256": "83efbc46302b3fa5a261ab7f8ae28f602e7ab1aaf8834f23fe57ac66e6744f4b",
+ "note": "앞으로 나갈 돈을 리스트나 달력으로 볼 수 있어요."
 }
