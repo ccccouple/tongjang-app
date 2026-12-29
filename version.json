@@ -1,8 +1,8 @@
 {
- "code": 340,
- "name": "1.24",
- "file": "woorijip-1.24.apk",
+ "code": 350,
+ "name": "1.25",
+ "file": "woorijip-1.25.apk",
  "size": 5542182,
- "sha256": "83efbc46302b3fa5a261ab7f8ae28f602e7ab1aaf8834f23fe57ac66e6744f4b",
- "note": "앞으로 나갈 돈을 리스트나 달력으로 볼 수 있어요."
+ "sha256": "0bc48b139775a851260e56217978625c45ece52cf2e98913cbf53aec7f7d8593",
+ "note": "앞으로 나갈 돈을 통장과 카드로 나눠 보여 드려요."
 }
